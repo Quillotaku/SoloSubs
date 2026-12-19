@@ -4,6 +4,10 @@
 FROM node:24-bookworm-slim AS build
 WORKDIR /app
 COPY package.json package-lock.json .npmrc ./
+# npm runs node-gyp for better-sqlite3 even though it ships a prebuilt binary, and node-gyp needs Python and a toolchain.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends python3 make g++ \
+    && rm -rf /var/lib/apt/lists/*
 RUN npm ci
 COPY . .
 RUN npm run build && npm prune --omit=dev
