@@ -5,7 +5,7 @@
 #   database.mode: postgres  Several web pods (HPA) plus worker pods that share the polling.
 
 image:
-  repository: ghcr.io/OWNER/solosubs
+  repository: ghcr.io/quillotaku/solosubs
   tag: ""            # defaults to the chart appVersion
   pullPolicy: IfNotPresent
 imagePullSecrets: []
