@@ -105,8 +105,6 @@ That renders:
 | `thumbnailCache.*` | off, 30 days, `maxSize` 1800Mi | Image cache |
 | `proxy.url` / `proxy.noProxy` | empty | Outgoing proxy |
 
-CI lints and renders the chart in both modes (`.github/workflows/docker.yml`).
-
 ## Moving from SQLite to Postgres
 
 1. Start SoloSubs once against the empty Postgres database (`DATABASE_URL=postgres://…`), so it creates the tables. Stop it.
