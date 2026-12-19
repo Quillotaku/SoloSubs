@@ -1,6 +1,6 @@
 services:
   solosubs:
-    image: ghcr.io/OWNER/solosubs:latest
+    image: solosubs:latest
     build: .
     container_name: solosubs
     ports:
