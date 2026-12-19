@@ -130,7 +130,7 @@ Every channel `UC<rest>` has auto-generated upload playlists:
 
 Feed URL: `https://www.youtube.com/feeds/videos.xml?playlist_id=<ID>`. Each returns the latest **~15** entries.
 
-Plan per channel (confirmed by the spikes, see [SPIKES.md](SPIKES.md)):
+Plan per channel (confirmed by the spikes):
 
 1. Every 15 min, fetch `UULF…`. Store new entries as `kind='video'`.
 2. Every 60 min, fetch `UUSH…`. Store as `kind='short'` (shown only when the profile's Shorts toggle is on).

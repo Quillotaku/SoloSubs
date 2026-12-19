@@ -93,15 +93,11 @@ flowchart LR
 
 ## Project docs
 
-| File                                         | What's in it                                                                                            |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| [docs/PRD.md](docs/PRD.md)                   | Product requirements: goals, users, features, non-goals                                                 |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Stack, data model, feed fetching, TV casting, auth                                                      |
-| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)     | Docker and Kubernetes plan                                                                              |
-| [docs/SPIKES.md](docs/SPIKES.md)             | Spike results: feeds, classifier, channel resolve, send-to-TV (all ✅)                                  |
-| [docs/DECISIONS.md](docs/DECISIONS.md)       | Decision log: each question asked and the answer chosen                                                 |
-| [docs/RELEASING.md](docs/RELEASING.md)       | Release checklist (feeds and TV protocol on real devices) and what to do when YouTube changes something |
-| [docs/ROADMAP.md](docs/ROADMAP.md)           | v1 scope, later phases, open questions, risks                                                           |
+| File                                         | What's in it                                            |
+| -------------------------------------------- | ------------------------------------------------------- |
+| [docs/PRD.md](docs/PRD.md)                   | Product requirements: goals, users, features, non-goals |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Stack, data model, feed fetching, TV casting, auth      |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)     | Docker and Kubernetes plan                              |
 
 ## At a glance
 
